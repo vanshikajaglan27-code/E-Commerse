@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraStore - Premium Tech & Gadgets</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header id="header">
+        <div class="logo">Aura<span>Store</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Shop</a>
+        </nav>
+        <div class="cart-icon" id="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge" id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Elevate Your Lifestyle</h1>
+            <p>Discover premium tech gadgets designed for the modern world. Uncompromising quality meets futuristic design.</p>
+            <a href="#products" class="btn primary-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <h2 class="section-title">Trending Products</h2>
+        <div class="product-grid" id="product-grid">
+            <!-- Products injected by JS -->
+        </div>
+    </section>
+
+    <!-- Product Details Modal -->
+    <div class="modal" id="product-modal">
+        <div class="modal-content product-detail">
+            <span class="close-btn" id="close-product-modal">&times;</span>
+            <div class="product-detail-layout">
+                <div class="product-detail-img">
+                    <img id="modal-img" src="" alt="Product">
+                </div>
+                <div class="product-detail-info">
+                    <h2 id="modal-title">Product Title</h2>
+                    <p class="price" id="modal-price">$0.00</p>
+                    <p class="description" id="modal-desc">Product description goes here. It provides details about the features and benefits.</p>
+                    <button class="btn secondary-btn" id="modal-add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <span class="close-btn" id="close-cart">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected by JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn primary-btn checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <footer>
+        <p>&copy; 2026 AuraStore. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Chatbase Chatbot Integration -->
+    <script>
+      window.embeddedChatbotConfig = {
+      chatbotId: "wQMtC87ermfaG2_PLIyk4",
+      domain: "www.chatbase.co"
+      }
+    </script>
+    <script
+      src="https://www.chatbase.co/embed.min.js"
+      chatbotId="wQMtC87ermfaG2_PLIyk4"
+      domain="www.chatbase.co"
+      defer>
+    </script>
+</body>
+</html>
